@@ -1,0 +1,49 @@
+body {
+  background-color: #b3e5fc;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: #000;
+}
+
+.container {
+  margin-top: 40px;
+}
+
+.semester-buttons button,
+.clear-btn,
+.buttons button {
+  background-color: #0288d1;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.clear-btn {
+  background-color: #00796b;
+}
+
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 8px;
+}
+
+input, select {
+  padding: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+
+
+
+
+
+s

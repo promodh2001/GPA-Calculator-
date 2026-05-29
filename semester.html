@@ -1,0 +1,103 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semester GPA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2 id="semesterTitle">Semester GPA</h2>
+    <h3>GPA : <span id="semesterGPA">0.00</span></h3>
+    <h3>Credits : <span id="semesterCredits">0.00</span></h3>
+
+    <table>
+      <tr><th>Subject</th><th>Grade</th><th>Credits</th></tr>
+      <tbody id="subjectTable">
+        <tr><td><input type="text" placeholder="Enter Subject"></td>
+            <td><select class="grade">
+              <option value="">--</option>
+              <option value="4.00">A+</option>
+              <option value="4.00">A</option>
+              <option value="3.70">A-</option>
+              <option value="3.30">B+</option>
+              <option value="3.00">B</option>
+              <option value="2.70">B-</option>
+              <option value="2.30">C+</option>
+              <option value="2.00">C</option>
+              <option value="1.70">C-</option>
+              <option value="1.30">D+</option>
+              <option value="1.00">D</option>
+              <option value="0.00">E</option>
+            </select></td>
+            <td><input type="number" class="credits" min="0"></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="buttons">
+      <button onclick="calculateSemesterGPA()">CALCULATE</button>
+      <button onclick="resetSemester()">RESET</button>
+      <button onclick="window.location.href='index.html'">BACK</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semester GPA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2 id="semesterTitle">Semester GPA</h2>
+    <h3>GPA : <span id="semesterGPA">0.00</span></h3>
+    <h3>Credits : <span id="semesterCredits">0.00</span></h3>
+
+    <table>
+      <tr><th>Subject</th><th>Grade</th><th>Credits</th></tr>
+      <tbody id="subjectTable">
+        <tr>
+          <td><input type="text" placeholder="Enter Subject"></td>
+          <td>
+            <select class="grade">
+              <option value="">--</option>
+              <option value="4.00">A+</option>
+              <option value="4.00">A</option>
+              <option value="3.70">A-</option>
+              <option value="3.30">B+</option>
+              <option value="3.00">B</option>
+              <option value="2.70">B-</option>
+              <option value="2.30">C+</option>
+              <option value="2.00">C</option>
+              <option value="1.70">C-</option>
+              <option value="1.30">D+</option>
+              <option value="1.00">D</option>
+              <option value="0.00">E</option>
+            </select>
+          </td>
+          <td><input type="number" class="credits" min="0"></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="buttons">
+      <button onclick="addSubject()">+ ADD SUBJECT</button>
+      <button onclick="calculateSemesterGPA()">CALCULATE</button>
+      <button onclick="resetSemester()">RESET</button>
+      <button onclick="window.location.href='index.html'">BACK</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
